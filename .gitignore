@@ -1,0 +1,4 @@
+captures/
+outils/
+*.bak*
+.DS_Store
