@@ -358,16 +358,16 @@
    "accroche": "Une cassette dans le talon, et une marque qui invente ses technologies, du Kinvara à l'Endorphin.",
    "chiffre": {
     "v": "4 mm",
-    "t": "de drop au talon pour le Kinvara de 2009, une idée alors nouvelle."
+    "t": "de drop au talon pour le Kinvara de 2010, une idée alors nouvelle."
    },
    "paras": [
     "La GRID est le système de stabilité et d'amorti de Saucony : une sorte de cassette placée dans le talon. Le Grid SD, sorti en 1991, est présenté par Saucony comme l'icône qui a introduit la GRID. Les modèles 8000 (1993) et 9000 (1994) suivent.",
     "Les sources divergent. Un guide de revendeur dit que le Grid 9000 fut le premier modèle GRID, une autre source parle de la fin des années 80, et la page histoire de Saucony date de 2000 le Grid Web, qui est en fait une réédition. Retiens la version de Saucony : 1991, mais avec prudence.",
-    "Autres jalons : l'Azura (1988), la pointe de cross Kilkenny (2003), qui selon Saucony « a changé le paysage de la compétition de cross », et le Peregrine de trail (2011). Le Kinvara sort en 2009, pas en 2010, et fait connaître le drop de 4 mm entre talon et avant-pied.",
+    "Autres jalons : l'Azura (1988), la pointe de cross Kilkenny (2003), qui selon Saucony « a changé le paysage de la compétition de cross », et le Peregrine de trail (2011). Le Kinvara sort au printemps 2010 (la fiche Kinvara 1 de Saucony le dit ; sa page histoire écrit 2009) et fait connaître le drop de 4 mm entre talon et avant-pied.",
     "Côté mousses, la marque lance EVERUN avec le Triumph ISO 2 en 2015, puis PWRRUN+ en 2019. En 2020 arrive l'Endorphin Pro : annoncée en mai, en vente le 1er juin 2020 à 200 dollars, avec une mousse PWRRUN PB et une plaque en carbone en forme de S. La Pro 2 suit en 2021, la Pro 3 en août 2022, la Pro 4 le 29 février 2024.",
     "Un détail qui évite les confusions : l'Endorphin Speed a une plaque en nylon, pas en carbone. Le coureur Jared Ward a porté des prototypes d'Endorphin au marathon de New York en 2018, où il termine sixième, selon une source secondaire. Et le sens des lettres « PB » de la mousse n'est pas confirmé : ne le cite pas.",
     "Pourquoi la technologie compte-t-elle pour parler de culture ? Parce qu'une sneaker rétro garde les traces de sa technologie d'origine : la cassette de la GRID, la forme du talon, la semelle moulée. Les collectionneurs lisent ces détails comme des dates de naissance. Savoir ce que fait la GRID, c'est savoir pourquoi un Grid 9000 ressemble à un Grid 9000.",
-    "Comment vérifier ? Les pages histoire de Saucony datent le Grid SD de 1991 et le Kinvara de 2009 : c'est la source à citer. Pour l'Endorphin Pro, les articles de presse spécialisée du 1er juin 2020 donnent le prix de 200 dollars. Pour tout détail de composition d'une mousse, demande-toi si la marque l'a écrit elle-même : sinon, ne l'affirme pas."
+    "Comment vérifier ? Le catalogue Saucony Originals date le Grid SD de 1991 ; pour le Kinvara, la fiche produit Kinvara 1 dit 2010 alors que la page histoire dit 2009 : cite 2010. Pour l'Endorphin Pro, les articles de presse spécialisée du 1er juin 2020 donnent le prix de 200 dollars. Pour tout détail de composition d'une mousse, demande-toi si la marque l'a écrit elle-même : sinon, ne l'affirme pas."
    ],
    "tableau": {
     "cols": [
@@ -381,7 +381,7 @@
      ],
      [
       "Kinvara",
-      "2009"
+      "2010"
      ],
      [
       "EVERUN (Triumph ISO 2)",
@@ -401,7 +401,7 @@
      ]
     ]
    },
-   "note": "Le sigle « Ground Reaction Inertia Device » vient d'un seul revendeur et n'est pas confirmé. La date du premier Triumph, du Hornet et de l'Endorphin Speed n'est pas vérifiée. Aucun lien entre le Kinvara et le courant minimaliste n'est sourcé : on sait seulement que le Kinvara est sorti pendant cette vague.",
+   "note": "Le sigle « Ground Reaction Inertia Device » n'a été trouvé sur aucune source sérieuse : ne le cite pas. La date du premier Triumph, du Hornet et de l'Endorphin Speed reste introuvable. Le lien avec le minimalisme, lui, est confirmé : Saucony présente le Kinvara 1 comme « a minimalist running shoe ». Le livre Born to Run, en revanche, n'est jamais cité par la marque.",
    "versus": [
     {
      "src": "peregrine.jpg",
@@ -416,15 +416,10 @@
    "quiz": [
     {
      "q": "Le Kinvara, première génération, sort en quelle année ?",
-     "options": [
-      "2007",
-      "2009",
-      "2010",
-      "2012"
-     ],
+     "options": ["2007", "2010", "2009", "2012"],
      "bonne": 1,
-     "ok": "2009, avec un drop de 4 mm : Saucony l'écrit lui-même.",
-     "ko": "C'est 2009. 2010 est une erreur courante."
+     "ok": "2010, avec un drop de 4 mm : la fiche Kinvara 1 de Saucony l'écrit.",
+     "ko": "C'est 2010. Piège : la page histoire de Saucony écrit 2009."
     },
     {
      "q": "Laquelle de ces affirmations sur l'Endorphin est fausse ?",
@@ -589,7 +584,7 @@
      ]
     ]
    },
-   "note": "Ces années viennent du catalogue Saucony Originals (page canadienne). Non vérifiées : les années d'origine du Courageous, du Matrix (« années 90 » ou « 2000 »), de l'Echelon, du Cohesion et du Grid Azura 2000, et les dates de réédition du Jazz, du Shadow, du DXN et du Grid SD. Un site raconte que le Jazz est devenu le n°1 des ventes en Italie, mais seulement via un article payant non relu.",
+   "note": "Ces années viennent du catalogue Saucony Originals (page canadienne). Non vérifiées : les années d'origine du Courageous, du Matrix (« années 90 » ou « 2000 »), de l'Echelon, du Cohesion et du Grid Azura 2000, et les dates de réédition du Jazz, du Shadow, du DXN et du Grid SD. Un site raconte que le Jazz est devenu le n°1 des ventes en Italie, mais aucune autre source ne le confirme : ne le cite pas.",
    "versus": [
     {
      "src": "jazz.jpg",
@@ -700,7 +695,7 @@
      ]
     ]
    },
-   "note": "Une seule source : Snow Beach et la veste Polo célèbre grâce à Raekwon ; Rabbit Hole d'Extra Butter (22 décembre 2021, monde le 7 janvier 2022) ; Starcow Armor Désert. À trancher : la capsule « Olive Branch » de END. (article du 19 mai 2026, alors qu'une recherche parlait de septembre 2025). Je ne cite pas Concepts ni Bianca Chandon : rien n'a été trouvé.",
+   "note": "Revérifié le 8 décembre : Snow Beach de Packer (8 août 2014), White Rabbit d'Extra Butter (« Rabbit Hole » chez END. ; 22 décembre 2021, monde le 7 janvier 2022), Starcow Armor Desert (22 novembre 2024). Le lien avec Raekwon reste une source unique. La capsule « Olive Branch » de END. est sortie le 19 septembre 2025 : la date de mai 2026 était une mise à jour de l'article. Je ne cite pas Concepts ni Bianca Chandon : rien n'a été trouvé.",
    "citation": "Une collab, c'est un modèle d'archive, un partenaire et une histoire à raconter.",
    "quiz": [
     {
@@ -760,7 +755,7 @@
    },
    "paras": [
     "« Y2K » veut dire année 2000. Un « tech runner » est une chaussure de course d'époque, argentée et technique, portée en ville. Le « dad shoe » est une sneaker volumineuse, longtemps jugée peu cool. Le « gorpcore » est la mode outdoor portée en ville.",
-    "Les deux stars du moment : le ProGrid Triumph 4, dont l'origine date de 2007, et le ProGrid Omni 9, lancé en 2010. Le Triumph 4 revient fin 2022 en « OG Yellow Chrome » à 150 dollars, selon une source unique. Le 3D Grid Hurricane, avec un coloris de 1997 selon Highsnobiety (une seule source), a lui aussi une réédition en 2022.",
+    "Les deux stars du moment : le ProGrid Triumph 4, dont l'origine date de 2007, et le ProGrid Omni 9, lancé en 2010. Le Triumph 4 revient fin 2022 dans son coloris jaune chromé d'origine, à 140 dollars selon Highsnobiety. Le 3D Grid Hurricane, modèle de 1997, a lui aussi été réédité en juin-juillet 2022, à 120 dollars (Hypebeast).",
     "Le 12 août 2026, StockX désigne Saucony « marque à plus forte croissance », devant ASICS, tirée par l'Omni 9 et le Triumph 4. Brendan Dunne, de StockX, explique que celui qui voulait la collab Jae Tips a plus de chances d'acheter aujourd'hui des modèles « inline », vendus normalement. Les collabs rafraîchissent l'image, les modèles courants font les volumes.",
     "Les chiffres de Wolverine confirment : 144,3 millions de dollars pour Saucony au deuxième trimestre 2025 (+41,5 %), 133,1 millions au troisième (+27 %), et environ un tiers de cette croissance vient de nouvelle distribution. Dave Cory, directeur produit mondial, dit : « It feels like Saucony's time is now », c'est le moment de Saucony.",
     "Pourquoi la mode aime les runners rétro ? Aucune source économique solide ne l'explique. Si on te le demande, c'est un avis, pas un fait : tu peux dire ce que tu vois, pas ce que tu sais. Jason Faustino résume l'approche de la marque ainsi : « transformational over transactional », plus transformer que vendre.",
@@ -841,7 +836,7 @@
     "La Ride est une chaussure d'entraînement quotidien neutre : celle qu'on met pour courir trois ou quatre fois par semaine, sans chercher le chrono. Selon Saucony, la première Ride sort en 2008. Brian Moore dit à Sneaker Freaker que depuis 20 ans, la Ride est « l'une de nos plus grosses franchises ».",
     "Ce qui est vérifié : l'origine en 2008 (Saucony), l'arrivée de la mousse EVERUN avec le Triumph ISO 2 en 2015, la Ride ISO en mai 2018 (Canadian Running Magazine) et le passage à PWRRUN+ en 2019. Une source secondaire date aussi la Ride 10 de la mousse POWERFOAM avec 10 mm de drop.",
     "Ce qui vient d'une source secondaire, Sole Successor : la Ride 13 est de 2020, la 15 de 2022 (plus légère, 8,8 onces), la 17 de 2024 (PWRRUN+ pleine longueur), la 19 de 2026, à 145 dollars et 8,9 onces. Un autre blog contredit l'idée que la Ride 19 soit en mousse supercritique : à vérifier sur saucony.com.",
-    "Ce qui n'est pas vérifié : les années des Ride 2 à 12, le nom « ProGrid Ride » en 2008 par une source indépendante, et toute récompense. Aucun prix n'a été trouvé pour la Ride. La Ride 20 est annoncée pour début 2027 à 145 dollars, mais seulement par un site d'avant-première, sans communiqué de Saucony.",
+    "Ce qui n'est pas vérifié : les années des Ride 2 à 12, le nom « ProGrid Ride » en 2008 par une source indépendante, et toute récompense. Aucun prix n'a été trouvé pour la Ride. La Ride 20 apparaît chez des revendeurs à partir du 1er janvier 2027, vers 150 dollars, sans communiqué de Saucony lu.",
     "Ne confonds pas trois chaussures. La Ride 1 de 2026 est une réédition lifestyle de la Ride de 2008. La Ride 19 est la chaussure de course actuelle. Et la Ride Millennium est une sneaker Y2K distincte, qui n'est pas la Ride 1.",
     "Pourquoi la Ride est-elle si discrète dans la culture ? Parce qu'elle a toujours été une chaussure d'entraînement : on la porte, on l'use, on la remplace. Les collectionneurs rangent plutôt le Jazz et le Shadow, qui ont une identité de style. Voilà ce qui rend le retour de la Ride 1 intéressant : un modèle de tous les jours devient un modèle de collection.",
     "Comment vérifier ? Pour les caractéristiques techniques d'une Ride actuelle, la page produit de saucony.com est la seule source qui compte : les blogs se contredisent sur la mousse de la Ride 19. Pour l'origine de 2008, la fiche de la ProGrid Ride 1 le dit en toutes lettres. Pour toute année intermédiaire, le bon réflexe est d'écrire « je ne sais pas »."
@@ -874,11 +869,11 @@
      ],
      [
       "Ride 20 début 2027",
-      "Annoncé, non confirmé"
+      "Chez des revendeurs, sans communiqué"
      ]
     ]
    },
-   "note": "La numérotation et le rythme annuel (Ride 13 en 2020) viennent d'un site d'avis. La Ride 20 (début 2027, 145 dollars, 36 mm au talon, 8 mm de drop, 252 g) vient d'un article de prévision : c'est du probable, pas du confirmé.",
+   "note": "La numérotation et le rythme annuel (Ride 13 en 2020) viennent d'un site d'avis. La Ride 20 (début 2027, 36 mm au talon, 8 mm de drop, 252 g) vient d'un article de prévision ; les revendeurs l'affichent vers 150 dollars, sans communiqué de Saucony.",
    "citation": "Ride 1, Ride 19, Ride 20 : trois chaussures, trois statuts. Ne les mélange pas.",
    "quiz": [
     {
@@ -927,8 +922,8 @@
    "paras": [
     "Le 26 juin 2026, Saucony annonce la ProGrid Ride 1. Brian Moore parle d'un retour « long-awaited » presque 18 ans après ses débuts. Le lancement a lieu à la Paris Fashion Week, au café Cortado, dans le Marais, pendant une résidence du 24 au 26 juin, la 10e saison de Saucony à la PFW.",
     "Un premier coloris, Buttercup, sort en édition limitée le 26 juin chez des revendeurs sélectionnés. Des coloris suivent plus tard dans l'été, avec une sortie élargie autour du 15 juillet 2026 (Sneaker Freaker, Sneaker News). Saucony dit qu'elle a affiné cette silhouette d'archive avec des améliorations techniques, tout en respectant l'esprit des années 2000.",
-    "La fiche produit parle d'un mesh ouvert à construction hexagonale, de surimpressions métalliques, d'un amorti neutre et d'une « webbed shank-cage » unique. La Ride 1 est présentée comme un descendant de la Trigon, un des premiers Saucony avec ProGrid, mais ce lien vient d'une seule source.",
-    "Le prix en France : 150 euros sur la fiche Saucony, 149 euros chez Overkill pour le Buttercup. Côté États-Unis : 140 dollars. Un article donne 175 dollars : il ne colle pas avec les fiches produit, ne le cite pas. Le prix varie selon les revendeurs, les soldes et les pays.",
+    "La fiche produit parle d'un mesh ouvert à construction hexagonale, de surimpressions métalliques, d'un amorti neutre et d'une « webbed shank-cage » unique. Sneaker Freaker la présente comme un descendant de la Trigon, un des premiers Saucony avec ProGrid ; Saucony ne le dit pas : cite-le « selon Sneaker Freaker ».",
+    "Le prix en France : 150 euros sur la fiche Saucony, 149 euros chez Overkill pour le Buttercup. Côté États-Unis : 140 dollars. Les 175 dollars qu'on voit passer étaient le prix de la Buttercup limitée du lancement, pas celui des coloris courants. Le prix varie selon les revendeurs, les soldes et les pays.",
     "Les points sensibles. Le noir n'est pas un « triple black » strict : il s'appelle « Black | Gunmetal », code S101807-1001. Et « Ride 1 2027 » n'est pas le nom d'un modèle : les coloris printemps-été 2027 ont été présentés à la PFW de juin 2026, d'après le preview de Sneaker News du 26 juin. Il reste à faire confirmer cette lecture par la marque.",
     "Pourquoi la Paris Fashion Week ? Saucony y est depuis dix saisons selon Daze, et la marque en fait un rendez-vous de lancement, avec une résidence de trois jours au café Cortado. Lancer une chaussure de course à la mode plutôt que dans une boutique de running montre où la marque veut jouer : dans le style autant que dans la performance.",
     "Comment vérifier ? Le communiqué du 26 juin 2026 est sur le blog de Saucony, la fiche France donne les codes et les prix, et Sneaker Freaker raconte l'histoire de la chaussure. Compare les trois : si un chiffre ne figure que dans un seul, il va dans la case « source unique ». Le prix, lui, se relit toujours le jour même."
@@ -1001,7 +996,7 @@
       "Environ 200 euros"
      ],
      "bonne": 0,
-     "ok": "150 euros sur la fiche Saucony FR, 149 euros chez un revendeur. Le 175 est un dollar d'un seul article.",
+     "ok": "150 euros sur la fiche Saucony FR, 149 euros chez un revendeur. Les 175 dollars, c'était la Buttercup limitée.",
      "ko": "Autour de 150 euros."
     },
     {
@@ -1028,13 +1023,13 @@
     "t": "l'immeuble du 9 rue de Poitou : réserves, boutique, showroom, communauté et bureaux."
    },
    "paras": [
-    "Saucony appartient à Wolverine World Wide, à Rockford, dans le Michigan. Les équipes design sont à Boston, dans un « Global Innovation Hub » ouvert en novembre 2024 (l'adresse varie selon les sources : 90 ou 100 Causeway Street). La campagne mondiale « Run As One » a été lancée le 4 mars 2025 : ses mots, une célébration du voyage partagé de ceux qui courent.",
+    "Saucony appartient à Wolverine World Wide, à Rockford, dans le Michigan. Les équipes design sont à Boston, dans un « Global Innovation Hub » ouvert en novembre 2024 (90 Causeway Street, selon le communiqué de Wolverine). La campagne mondiale « Run As One » a été lancée le 4 mars 2025 : ses mots, une célébration du voyage partagé de ceux qui courent.",
     "À Paris, Saucony a eu un pop-up « Sync Space » au 141 rue du Temple, pendant la Fashion Week hommes de juin 2025, jusqu'au 28. On y a vu l'avant-première mondiale de l'Endorphin Speed 5 et des runs avec des clubs. Puis vient l'idée d'une « Key City » : Paris comme ville stratégique.",
-    "Le lieu du talk : le 9 rue de Poitou, dans le Marais. C'est un « Pioneer Hub » sur cinq niveaux, avec réserves, logistique, boutique, showroom avec espace communauté et bureaux, visant les 25-35 ans (Cameron Black, FashionNetwork, 27 janvier 2026). L'ouverture était annoncée pour juin 2026, elle n'a pas eu lieu à cette date, et on ne sait pas si elle est effective.",
-    "Les dates annoncées : une source parle d'une ouverture le 3 décembre, avant le 10 km de la Tour Eiffel du 6 décembre 2026 ; un autre article (3 décembre) parle d'un comptoir café La Marzocco sans date d'ouverture publique. Ne donne donc pas de date d'ouverture : dis seulement que c'est le flagship de la marque dans le Marais.",
-    "Reste la communauté. Une offre d'emploi parle de lancer le « Saucony Social Club », avec le magasin parisien comme point central et un compte Instagram, mais le nom exact du compte n'a pas été retrouvé. Avant lui, un « Saucony Run Club Paris » a eu des sorties en 2024, par exemple le 30 octobre 2024 avec la Fondation des Femmes, selon une seule source.",
+    "Le lieu du talk : le 9 rue de Poitou, dans le Marais. C'est un « Pioneer Hub » sur cinq niveaux, avec réserves, logistique, boutique, showroom avec espace communauté et bureaux, visant les 25-35 ans (Cameron Black, FashionNetwork, 27 janvier 2026). L'ouverture était annoncée pour juin 2026, elle n'a pas eu lieu à cette date ; le lieu a finalement ouvert en « soft opening » le 3 décembre 2026, avec un café au rez-de-chaussée (communiqué Saucony).",
+    "Les dates : ouverture en douceur le 3 décembre, juste avant le « Saucony 10 km de la Tour Eiffel » du 6 décembre 2026, dont Saucony est partenaire titre. Le programme annoncé à partir du 8 décembre : talks, ateliers, book club et courses ; ton talk en fait partie.",
+    "Reste la communauté. Une offre d'emploi parle de lancer le « Saucony Social Club », avec le magasin parisien comme point central. C'est lui qui organise ton talk sur Luma, sous le nom « Saucony Social Club Paris », avec le compte Instagram @sauconysocialclub. Sa date de création, elle, reste inconnue.",
     "Pourquoi un flagship à Paris ? La marque y parle d'une « Key City strategy », une ville clé qui sert de vitrine européenne, avec une cible de 25 à 35 ans. Un immeuble de cinq niveaux mélange vente, stockage, bureaux et espace de communauté : ce n'est pas qu'une boutique, c'est un lieu où la marque vit.",
-    "Comment vérifier ? Pour l'adresse et la description, l'article de FashionNetwork du 27 janvier 2026 est la source. Pour l'ouverture, regarde les comptes officiels de la marque la veille : c'est le seul moyen d'être sûr. Et si on te demande le nombre de coureurs de la communauté, réponds que tu ne l'as pas vérifié."
+    "Comment vérifier ? Pour l'adresse et la description, l'article de FashionNetwork du 27 janvier 2026 est la source. Pour l'ouverture, le communiqué de Saucony du 3 décembre 2026 fait foi. Et si on te demande le nombre de coureurs de la communauté, réponds que tu ne l'as pas vérifié."
    ],
    "tableau": {
     "cols": [
@@ -1056,11 +1051,11 @@
      ],
      [
       "Date d'ouverture effective",
-      "Non vérifiée"
+      "3 décembre 2026 (soft opening)"
      ],
      [
       "Saucony Social Club",
-      "Offre d'emploi, compte non retrouvé"
+      "Organise le talk, @sauconysocialclub"
      ],
      [
       "Tour Eiffel 10K, 6/12/2026",
@@ -1088,22 +1083,22 @@
      "options": [
       "Il a ouvert en juin 2026",
       "Il est au 9 rue de Poitou, sur cinq niveaux",
-      "Il a ouvert le 3 décembre 2026",
+      "Il a ouvert en mars 2026",
       "Il s'appelle Social Club"
      ],
      "bonne": 1,
-     "ok": "Adresse et cinq niveaux : FashionNetwork. L'ouverture de juin n'a pas eu lieu, celle du 3 décembre n'est pas vérifiée.",
+     "ok": "Adresse et cinq niveaux : FashionNetwork. Ni juin ni mars : il a ouvert en soft opening le 3 décembre 2026.",
      "ko": "Seul le 9 rue de Poitou, sur cinq niveaux, est confirmé."
     },
     {
-     "q": "Vrai ou faux : l'Instagram officiel du Saucony Social Club est confirmé.",
+     "q": "Vrai ou faux : la date de création du Saucony Social Club est connue.",
      "options": [
       "Vrai",
       "Faux"
      ],
      "bonne": 1,
-     "ok": "Faux : une offre d'emploi évoque un compte, mais son nom exact n'a pas été retrouvé.",
-     "ko": "Non : le nom exact du compte n'est pas vérifié."
+     "ok": "Faux : on sait qu'il organise ton talk (@sauconysocialclub), pas quand il est né.",
+     "ko": "Non : sa date de création n'est écrite nulle part."
     }
    ]
   },
@@ -1187,7 +1182,7 @@
     },
     {
      "titre": "9. Kinvara",
-     "texte": "2009, avec un drop de 4 mm."
+     "texte": "2010, avec un drop de 4 mm."
     },
     {
      "titre": "10. Endorphin Pro",
@@ -1245,7 +1240,7 @@
     },
     {
      "titre": "Kinvara",
-     "texte": "2009, pas 2010."
+     "texte": "2010 (la page histoire de Saucony dit 2009)."
     },
     {
      "titre": "« Best Buy Runner's World 1981 »",
@@ -1265,11 +1260,11 @@
     },
     {
      "titre": "Prix",
-     "texte": "Autour de 150 euros en France ; 175 dollars ne colle pas avec les fiches."
+     "texte": "Autour de 150 euros en France ; 175 dollars, c'était la Buttercup limitée."
     },
     {
      "titre": "Social Club et ouverture",
-     "texte": "Le compte Instagram et la date d'ouverture du flagship ne sont pas vérifiés."
+     "texte": "Ouvert en soft opening le 3 décembre 2026 ; le Social Club organise le talk (@sauconysocialclub), sa date de création est inconnue."
     }
    ],
    "quiz": [
@@ -1288,7 +1283,7 @@
     {
      "q": "Lequel de ces faits est faux ?",
      "options": [
-      "Kinvara, 2009",
+      "Kinvara, 2010",
       "Dixon, 1983",
       "Ride 1 sortie en 2008",
       "Black | Gunmetal est le noir de la Ride 1"
